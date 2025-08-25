@@ -1,0 +1,115 @@
+.box > * {
+    border: 2px solid rgb(96, 139, 168);
+    border-radius: 5px;background-color: rgb(96 139 168 / 0.2);
+}
+
+.box {
+    border: 2px dotted rgb(96, 139, 168);
+    display: flex;
+}
+.one {
+    flex: 1 1 auto;
+}
+.two {
+    flex: 1 1 auto
+}
+.three {
+    flex: 1 1 auto
+}
+
+
+.container {
+    border: 1px solid goldenrod;
+    border-radius: 10px;
+    height: 10px;
+    background-color: gray;
+    display: flex;
+    align-items: center;
+}
+.container > div {
+    background-color: darkgoldenrod;
+    border: 1px solid darkgreen;
+    height: 50px;
+    flex: 1;
+    border-radius: 10px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 1px 1px 1px 1px darkgreen;
+    
+}
+div > a {
+    color: wheat;
+    font-weight: 900;
+    text-decoration: none;
+}
+:hover.play {
+    background-color: black;
+    cursor: pointer;
+}
+:hover.end {
+    background-color: black;
+    cursor: pointer;
+}
+
+
+
+
+.box1 {
+    border: 2px dotted indigo;
+    /* flex-direction: column; */
+    display: flex;
+    align-items: flex-start;
+    height: 200px;
+}
+.box1 div {
+    background-color: rgb(96 139 168 / 0.2);
+    border: 2px solid rgb(96 139 168 / 0.2);
+    border-radius: 5px;
+    padding: 20px;
+}
+.box1 > *:first-child {
+    align-self: stretch;
+}
+.selected{
+    align-self: center;
+}
+
+
+.multi {
+    width: 450px;
+    border: 2px dotted blue;
+    height: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-between;
+}
+.multi > * {
+    padding: 20px;
+    border: 2px solid red;
+    border-radius: 5px;
+    background-color: brown;
+    flex: 1 1 100px;
+}
+.multi div {
+    background-color: aqua;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 20px;
+}
+.box2 {
+    border: 2px dotted darkred;
+    display: flex;
+    
+}
+.box2 > * {
+    background-color: brown;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 5px;
+    
+}
+.box2 .push {
+    margin-left: auto;
+}
